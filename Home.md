@@ -1,1 +1,56 @@
-Welcome to the devctl wiki!
+# devctl wiki
+
+`devctl` is a configuration-driven local development orchestrator. It starts and stops services, resolves environment, optional Google identity, an auth-aware proxy, health checks, and centralized logs — from a keyboard-first TUI, a CLI, or an optional MCP server for coding agents.
+
+The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](https://opentui.com/docs/) interface. There is no Go binary.
+
+## Start here
+
+| Page | What you get |
+|------|----------------|
+| [How it fits together](overview) | Supervisor, TUI, CLI, MCP, and what lives on disk |
+| [Installation](installation) | Bun, `bun link`, optional `gcloud` |
+| [Quick start](quickstart) | First session: setup → doctor → TUI |
+| [Developer setup](developer-setup) | Day-to-day loop without admin privileges |
+| [Demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md) | Local invoicing example (no Google Cloud) |
+
+## Using it
+
+| Page | Side |
+|------|------|
+| [TUI](tui) | Screens, keys, slash commands, themes, settings |
+| [CLI](cli) | Commands, flags, exit codes, attach vs start |
+| [MCP](mcp) | Localhost Streamable HTTP for Claude, Cursor, Codex, Kilo |
+| [Logs](logs) | Buffer, filters, export, history |
+| [Doctor](doctor) | Environment and Google diagnostics |
+| [Troubleshooting](troubleshooting) | Symptom → fix |
+
+## Configuration
+
+| Page | Side |
+|------|------|
+| [Configuration](configuration) | Discovery, merge, validation, reload |
+| [Services](services) | Commands, ports, health, restart, dependencies |
+| [Profiles](profiles) | Named sets, session recovery |
+| [Environment](environment) | Source order, `${…}` refs, secrets |
+
+## Identity and proxy
+
+| Page | Side |
+|------|------|
+| [Authentication](authentication) | ADC, project source, `devctl auth` |
+| [Impersonation](impersonation) | Service-account tokens without keys |
+| [IAP](iap) | Audience, user vs SA identity tokens |
+| [Proxy](proxy) | Loopback routes, token endpoint |
+| [Admin setup](admin-setup) | IAM and APIs administrators own |
+| [Security](security) | Redaction, bind rules, credential files |
+
+## Reference
+
+| Page | Side |
+|------|------|
+| [Building from source](typescript) | `ts/` layout, tests, TUI config file |
+| [Architecture spec](devctl-architecture) | Original implementation specification (historical). Do not treat the `cmd/` tree there as the current repo. |
+| [License](https://github.com/amr-m-abdelgawad/devctl/blob/main/LICENSE) | MIT |
+
+Configuration never hard-codes service names, ports, or service accounts. Those belong in `.devctl/`.

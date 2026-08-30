@@ -49,7 +49,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 
 | Page | Side |
 |------|------|
-| [Building from source](typescript) | `ts/` layout, tests, TUI config file |
+| [Building from source](typescript) | `app/` layout, tests, TUI config file |
 | [Architecture spec](devctl-architecture) | Original implementation specification (historical). Do not treat the `cmd/` tree there as the current repo. |
 | [License](https://github.com/amr-m-abdelgawad/devctl/blob/main/LICENSE) | MIT |
 

@@ -9,7 +9,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | Page | What you get |
 |------|----------------|
 | [How it fits together](overview) | Supervisor, TUI, CLI, MCP, and what lives on disk |
-| [Installation](installation) | Bun, `bun link`, optional `gcloud` |
+| [Installation](installation) | Release binaries, Bun, `bun link`, optional `gcloud` |
 | [Quick start](quickstart) | First session: setup → doctor → TUI |
 | [Developer setup](developer-setup) | Day-to-day loop without admin privileges |
 | [Demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md) | Local invoicing example (no Google Cloud) |
@@ -29,7 +29,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 
 | Page | Side |
 |------|------|
-| [Configuration](configuration) | Discovery, merge, validation, reload |
+| [Configuration](configuration) | Discovery, merge, validation, JSON Schema, reload |
 | [Services](services) | Commands, ports, health, restart, dependencies |
 | [Profiles](profiles) | Named sets, session recovery |
 | [Environment](environment) | Source order, `${…}` refs, secrets |

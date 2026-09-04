@@ -33,6 +33,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Services](services) | Commands, ports, health, restart, dependencies |
 | [Profiles](profiles) | Named sets, session recovery |
 | [Environment](environment) | Source order, `${…}` refs, secrets |
+| [Plugins](plugins) | SDK contract, extension points, generic OIDC provider |
 
 ## Identity and proxy
 

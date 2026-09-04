@@ -140,3 +140,4 @@ Override the home directory with `DEVCTL_HOME`.
 | [Proxy](proxy) | Request flow and token endpoint |
 | [MCP](mcp) | Loopback Streamable HTTP |
 | [Environment](environment) | Source order, keychain, Secret Manager |
+| [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md) | How to report a vulnerability |

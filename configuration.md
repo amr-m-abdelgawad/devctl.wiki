@@ -130,4 +130,5 @@ The supervisor watches `.devctl/` (`fs.watch`, ~200ms debounce) and runs the sam
 - [Services](services)
 - [Profiles](profiles)
 - [Environment](environment)
+- [Plugins](plugins)
 - [How it fits together](overview)

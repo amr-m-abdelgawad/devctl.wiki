@@ -5,6 +5,7 @@
 * [Installation](installation)
 * [Quick start](quickstart)
 * [Developer setup](developer-setup)
+* [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md)
 
 **Use**
 * [TUI](tui)
@@ -19,6 +20,7 @@
 * [Services](services)
 * [Profiles](profiles)
 * [Environment](environment)
+* [Plugins](plugins)
 
 **Identity**
 * [Authentication](authentication)
@@ -30,4 +32,7 @@
 
 **Reference**
 * [Building from source](typescript)
+* [npm publishing](npm-publishing)
 * [Architecture spec](devctl-architecture)
+* [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md)
+* [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md)

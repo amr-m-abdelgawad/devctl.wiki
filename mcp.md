@@ -112,4 +112,5 @@ Doctor may report ports “in use” while your own services hold them — that 
 - [TUI](tui)
 - [CLI](cli)
 - [How it fits together](overview)
+- [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md)
 - [Security](security)

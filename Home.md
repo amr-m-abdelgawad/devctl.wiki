@@ -52,6 +52,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | Page | Side |
 |------|------|
 | [Building from source](typescript) | `app/` layout, tests, TUI config file |
+| [Architecture](architecture) | Layers, composition roots, import rules |
 | [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md) | Source loop, tests, and where to edit docs |
 | [npm publishing](npm-publishing) | Maintainer bootstrap, trusted publishing, and release trust |
 | [Architecture spec](devctl-architecture) | Original implementation specification (historical). Do not treat the `cmd/` tree there as the current repo. |

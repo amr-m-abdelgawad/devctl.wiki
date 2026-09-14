@@ -62,7 +62,8 @@ as dependencies.
 
 ## Related
 
-- [How it fits together](overview)
+- [Internals (contributor guide)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/index.md) — file-by-file map of the running code
+- [How it fits together](overview) — operator view of supervisor vs TUI vs CLI vs MCP
 - [Building from source](typescript)
 - Agent rules: `.cursor/rules/architecture.mdc`
 

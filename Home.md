@@ -49,6 +49,15 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Admin setup](admin-setup) | IAM and APIs administrators own |
 | [Security](security) | Redaction, bind rules, credential files |
 
+## Contribute to this repository
+
+These pages are **not** the operator manual. They map the TypeScript tree for people changing `devctl` itself.
+
+| Page | Side |
+|------|------|
+| [Internals (contributor guide)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/index.md) | How to read the repo, every layer, RPC, adding features |
+| [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md) | Source loop, tests, and where to edit docs |
+
 ## Reference
 
 | Page | Side |
@@ -56,7 +65,6 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Building from source](typescript) | `app/` layout, tests, TUI config file |
 | [Architecture](architecture) | Layers, composition roots, import rules |
 | [Platform bets](platform-bets) | Remote/multi-repo/k8s/OIDC/signing — design separately |
-| [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md) | Source loop, tests, and where to edit docs |
 | [npm publishing](npm-publishing) | Maintainer bootstrap, trusted publishing, and release trust |
 | [Architecture spec](devctl-architecture) | Original implementation specification (historical). Do not treat the `cmd/` tree there as the current repo. |
 | [License](https://github.com/amr-m-abdelgawad/devctl/blob/main/LICENSE) | MIT |

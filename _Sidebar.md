@@ -12,6 +12,8 @@
 * [CLI](cli)
 * [MCP](mcp)
 * [Logs](logs)
+* [LLM inspector](llm)
+* [Telemetry](telemetry)
 * [Doctor](doctor)
 * [Troubleshooting](troubleshooting)
 
@@ -20,6 +22,7 @@
 * [Services](services)
 * [Profiles](profiles)
 * [Environment](environment)
+* [Custom HTTP APIs](http)
 * [Plugins](plugins)
 
 **Identity**

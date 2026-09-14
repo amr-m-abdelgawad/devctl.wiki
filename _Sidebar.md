@@ -36,7 +36,6 @@
 **Reference**
 * [Building from source](typescript)
 * [npm publishing](npm-publishing)
-* [Architecture spec](devctl-architecture)
 * [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md)
 * [Internals (source map)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/README.md)
 * [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md)

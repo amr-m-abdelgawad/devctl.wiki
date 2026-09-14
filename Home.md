@@ -66,7 +66,6 @@ These pages are **not** the operator manual. They map the TypeScript tree for pe
 | [Architecture](architecture) | Layers, composition roots, import rules |
 | [Platform bets](platform-bets) | Remote/multi-repo/k8s/OIDC/signing — design separately |
 | [npm publishing](npm-publishing) | Maintainer bootstrap, trusted publishing, and release trust |
-| [Architecture spec](devctl-architecture) | Original implementation specification (historical). Do not treat the `cmd/` tree there as the current repo. |
 | [License](https://github.com/amr-m-abdelgawad/devctl/blob/main/LICENSE) | MIT |
 | [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md) | How to report a vulnerability |
 

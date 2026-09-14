@@ -23,6 +23,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [CLI](cli) | Commands, flags, exit codes, attach vs start |
 | [MCP](mcp) | Localhost Streamable HTTP for Claude, Cursor, Codex, Kilo |
 | [Logs](logs) | Buffer, filters, export, history |
+| [LLM inspector](llm) | LiteLLM spend logs (and later sources) in MCP, web, TUI, CLI |
 | [Doctor](doctor) | Environment and Google diagnostics |
 | [Troubleshooting](troubleshooting) | Symptom → fix |
 
@@ -34,6 +35,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Services](services) | Commands, ports, health, restart, dependencies |
 | [Profiles](profiles) | Named sets, session recovery |
 | [Environment](environment) | Source order, `${…}` refs, secrets |
+| [Custom HTTP APIs](http) | Named outbound recipes, token cache, local expose |
 | [Plugins](plugins) | SDK contract, extension points, generic OIDC provider |
 
 ## Identity and proxy
@@ -43,7 +45,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Authentication](authentication) | ADC, project source, `devctl auth` |
 | [Impersonation](impersonation) | Service-account tokens without keys |
 | [IAP](iap) | Audience, user vs SA identity tokens |
-| [Proxy](proxy) | Loopback routes, token endpoint |
+| [Proxy](proxy) | Loopback routes, token endpoint, recipe expose |
 | [Admin setup](admin-setup) | IAM and APIs administrators own |
 | [Security](security) | Redaction, bind rules, credential files |
 

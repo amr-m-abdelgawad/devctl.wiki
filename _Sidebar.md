@@ -34,6 +34,7 @@
 * [Security](security)
 
 **Reference**
+* [Changelog](https://github.com/amr-m-abdelgawad/devctl/blob/main/CHANGELOG.md)
 * [Building from source](typescript)
 * [npm publishing](npm-publishing)
 * [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md)

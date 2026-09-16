@@ -56,6 +56,10 @@ The CLI is the same controller over the same socket. Use it for scripts, CI, and
 
 Coding agents cannot keep a TUI child alive, so MCP is a **localhost Streamable HTTP** server on the supervisor. Default off. See [MCP](mcp).
 
+## Web
+
+An opt-in loopback console on the same supervisor (services, traces, logs, LLM inspector, graph). Off by default. `devctl web start` prints a URL with a per-bind token; `devctl status` shows the listen address without it. See [Telemetry](telemetry#web-ui).
+
 ## Configuration vs preferences
 
 | What | Where |
@@ -89,3 +93,4 @@ Local-only services (the [demo platform](https://github.com/amr-m-abdelgawad/dev
 - [CLI](cli)
 - [MCP](mcp)
 - [LLM inspector](llm)
+- [Telemetry](telemetry)

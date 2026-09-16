@@ -144,3 +144,5 @@ Changing the `plugins` **path list** hot-applies token providers, log parsers, a
 - [Environment](environment)
 - [Plugins](plugins)
 - [How it fits together](overview)
+- [Telemetry](telemetry)
+- [LLM inspector](llm)

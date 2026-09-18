@@ -11,6 +11,8 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [How it fits together](overview) | Supervisor, TUI, CLI, MCP, and what lives on disk |
 | [Installation](installation) | npm, release binaries, source install, optional `gcloud` |
 | [Quick start](quickstart) | First session: setup → doctor → TUI |
+| [Onboard your repository](onboarding) | Inventory, configure, validate, and verify your own stack |
+| [Examples & recipes](examples) | Frontend, workers, containers, proxy, and tracing workflows |
 | [Developer setup](developer-setup) | Day-to-day loop without admin privileges |
 | [Demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md) | Local invoicing example (no Google Cloud; opt-in Docker `data` profile) |
 | [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md) | Onboard a repo: survey what it runs and author `.devctl/` |
@@ -19,6 +21,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 
 | Page | Side |
 |------|------|
+| [Web console](web) | Browser controls, dependency graph, logs, traces, and LLM calls |
 | [TUI](tui) | Screens, keys, slash commands, themes, settings |
 | [CLI](cli) | Commands, flags, exit codes, attach vs start |
 | [MCP](mcp) | Localhost Streamable HTTP for Claude, Cursor, Codex, Kilo |

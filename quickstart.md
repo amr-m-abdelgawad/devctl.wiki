@@ -14,6 +14,8 @@ devctl
 
 With no config, the TUI opens **setup** instead of exiting: Enter writes a starter config, Esc leaves.
 
+For a guided path from existing startup commands to a validated configuration, follow [Onboard your repository](onboarding). For working stack patterns, see [Examples & recipes](examples).
+
 ## In the TUI
 
 ![The devctl dashboard after `enter` starts a profile — services healthy on the left, a live log stream on the right](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-dashboard.png)

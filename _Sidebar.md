@@ -4,10 +4,13 @@
 * [How it fits together](overview)
 * [Installation](installation)
 * [Quick start](quickstart)
+* [Onboard your repository](onboarding)
+* [Examples & recipes](examples)
 * [Developer setup](developer-setup)
 * [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md)
 
 **Use**
+* [Web console](web)
 * [TUI](tui)
 * [CLI](cli)
 * [MCP](mcp)

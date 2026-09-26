@@ -70,6 +70,7 @@ These pages are **not** the operator manual. They map the TypeScript tree for pe
 |------|------|
 | [Building from source](typescript) | `app/` layout, tests, TUI config file |
 | [Architecture](architecture) | Layers, composition roots, import rules |
+| [Roadmap](roadmap) | Phases before v1.0, experimental features, feedback from other stacks |
 | [Platform bets](platform-bets) | Remote/multi-repo/k8s/OIDC/signing — design separately |
 | [npm publishing](npm-publishing) | Maintainer bootstrap, trusted publishing, and release trust |
 | [Changelog](https://github.com/amr-m-abdelgawad/devctl/blob/main/CHANGELOG.md) | Notable changes, newest first |

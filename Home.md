@@ -39,6 +39,7 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Configuration](configuration) | Discovery, merge, validation, JSON Schema, reload |
 | [Services](services) | Commands, ports, health, restart, dependencies |
 | [Profiles](profiles) | Named sets, session recovery |
+| [Parallel stacks](parallel-stacks) | Several checkouts of one config at once, port slots, `devctl instances` |
 | [Environment](environment) | Source order, `${…}` refs, secrets |
 | [Custom HTTP APIs](http) | Named outbound recipes, token cache, local expose |
 | [Plugins](plugins) | SDK contract, extension points, generic OIDC provider |

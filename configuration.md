@@ -91,6 +91,7 @@ TUI appearance is **not** this file. Theme, keys, mouse, and MCP listen live in 
 | `proxy` | Listen address, token endpoint, routes (`inspect.enabled` captures bodies) — see [Proxy](proxy) |
 | `logs` | In-memory cap and persistence |
 | `telemetry.otlp` | Opt-in loopback OTLP/HTTP receiver, JSON or protobuf (off by default) — see [Telemetry](telemetry) |
+| `telemetry.store_max_bytes` | Byte budget for the trace store, proxy request spans included (64 MiB when unset) — see [Telemetry](telemetry) |
 | `web` | Opt-in loopback telemetry web UI (off by default, port 18900) — see [Web console](web) |
 | `llm` | Opt-in LLM traffic inspector (off by default) — see [LLM inspector](llm) |
 | `auth.refresh_threshold_seconds` | Token refresh window (default 300) |

@@ -41,11 +41,11 @@ devctl update [--json] [--check]
 
 `_supervisor` is an internal command. Do not invoke it by hand.
 
-![devctl --help lists every command, global flags, and exit codes](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/cli-help.png)
+![devctl --help lists every command, global flags, and exit codes](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/cli-help.png)
 
 ## Start, stop, status
 
-![devctl status — per-service state and health, plus the proxy, MCP, and web listener addresses](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/cli-status.png)
+![devctl status — per-service state and health, plus the proxy, MCP, and web listener addresses](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/cli-status.png)
 
 - `start` with `--profile` starts **exactly** that profile’s members. Omitted dependencies are not spawned; point members at deployed backends with `environments` / `service_environment` (see [Profiles](profiles)).
 - `start --overlay <name>` merges `.devctl/overlays/<name>.yaml` after `config.local.yaml` (same keys, presence-aware). The name is sticky for the session like `--profile` — omit it on later starts to keep it. Recorded in `state.json` as `config_overlay`. A missing file fails with `overlay "X" not found: .devctl/overlays/X.yaml`.

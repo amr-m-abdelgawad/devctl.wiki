@@ -23,7 +23,7 @@ flowchart TB
 
 The same supervisor drives every surface — here the loopback web console showing services, profiles, live proxy requests, and recent errors together:
 
-![The devctl web console overview — service health, KPI tiles, profiles, proxy requests, and recent errors, all from one supervisor](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-overview.png)
+![The devctl web console overview — service health, KPI tiles, profiles, proxy requests, and recent errors, all from one supervisor](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-overview.png)
 
 Nothing in the application knows your services by name. The supervisor reads `.devctl/`, starts argv (or explicit shell) processes and optional Docker/Podman containers, injects resolved env, and reports health.
 
@@ -84,7 +84,7 @@ flowchart LR
   logs -.-> auth["Auth only if Google is required"]
 ```
 
-Local-only services (the [demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md)) run without `gcloud`.
+Local-only services (the [demo platform](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md)) run without `gcloud`.
 
 ## Related
 

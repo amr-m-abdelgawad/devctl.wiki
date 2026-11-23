@@ -33,7 +33,7 @@ A module may export any combination of these named arrays:
 | `llmSources` | `{ name, capabilities(cfg), fetch(cfg, ctx) }` | Pull LLM calls into the inspector (`llm.sources[].type`) |
 | `trafficDecoders` | `{ name, decode({ path, side, messages }) }` | Named gRPC body decode for `inspect.grpc.decoder`. `messages` are already split and gunzipped. Return JSON-serializable value, or `undefined` to try the next decoder / JSON / `decode_raw`. |
 
-The TypeScript contracts and SDK constant are exported by [`app/src/plugin-sdk.ts`](https://github.com/amr-m-abdelgawad/devctl/blob/main/app/src/plugin-sdk.ts). A plugin must export arrays, each entry must have a non-empty `name`, and the methods shown above must be functions. Keep plugin startup code small: top-level exceptions cause the whole module to be skipped.
+The TypeScript contracts and SDK constant are exported by [`app/src/plugin-sdk.ts`](https://github.com/amr-m-abdelgawad/Devctl/blob/main/app/src/plugin-sdk.ts). A plugin must export arrays, each entry must have a non-empty `name`, and the methods shown above must be functions. Keep plugin startup code small: top-level exceptions cause the whole module to be skipped.
 
 ## Custom identity configuration
 
@@ -53,7 +53,7 @@ An identity provider can return a stable `tokenKey`. Token providers use that ke
 
 ## Generic OIDC reference plugin
 
-The repository includes [`plugins/oidc/index.ts`](https://github.com/amr-m-abdelgawad/devctl/blob/main/plugins/oidc/index.ts), a generic OAuth 2.0 client-credentials provider with OpenID Connect discovery.
+The repository includes [`plugins/oidc/index.ts`](https://github.com/amr-m-abdelgawad/Devctl/blob/main/plugins/oidc/index.ts), a generic OAuth 2.0 client-credentials provider with OpenID Connect discovery.
 
 ```yaml
 version: 1

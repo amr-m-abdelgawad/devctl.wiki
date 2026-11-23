@@ -1,6 +1,6 @@
 # Architecture
 
-`devctl` is a modular monolith with ports-and-adapters layering. The process model is unchanged: the CLI and TUI talk to a long-lived supervisor over a local socket; MCP and the web UI use supervisor-managed HTTP listeners. This page is the living layer map. For the file-by-file source map, see [Internals](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/index.md).
+`devctl` is a modular monolith with ports-and-adapters layering. The process model is unchanged: the CLI and TUI talk to a long-lived supervisor over a local socket; MCP and the web UI use supervisor-managed HTTP listeners. This page is the living layer map. For the file-by-file source map, see [Internals](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/index.md).
 
 ## System map
 
@@ -104,7 +104,7 @@ flowchart TD
   click otlp "https://github.com/amr-m-abdelgawad/devctl/blob/main/app/src/adapters/telemetry/otlp-http.ts"
 ```
 
-Log records and spans have separate stores. Process output reaches logging through lifecycle callbacks, while the OTLP receiver accepts logs and spans over HTTP+JSON. The proxy records request telemetry and requests credentials from the token subsystem; optional plugins can register additional token providers. Coordinators and ingestion paths are abbreviated here; see [Logs, telemetry, and LLM](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/logs-telemetry.md) for the complete data path, including the separate LLM call store.
+Log records and spans have separate stores. Process output reaches logging through lifecycle callbacks, while the OTLP receiver accepts logs and spans over HTTP+JSON. The proxy records request telemetry and requests credentials from the token subsystem; optional plugins can register additional token providers. Coordinators and ingestion paths are abbreviated here; see [Logs, telemetry, and LLM](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/logs-telemetry.md) for the complete data path, including the separate LLM call store.
 
 ### Follow the map into the code
 
@@ -112,14 +112,14 @@ Linked diagram nodes open their source on GitHub. These guides provide the same 
 
 | Area | Read next |
 |---|---|
-| Entrypoint, client, and daemon composition | [Bootstrap](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/bootstrap.md) and [Process model](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/process-model.md) |
-| CLI/TUI transport and daemon HTTP listeners | [RPC](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/rpc.md) and [Presentation](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/presentation.md) |
-| Commands, domain policies, and runtime contracts | [Application](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/application.md), [Domain](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/domain.md), and [Ports](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/ports.md) |
-| Host processes and containers | [Runtime](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/runtime.md) |
-| Configuration loading and reload | [Config pipeline](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/config-pipeline.md) |
-| Credentials and proxy traffic | [Identity and proxy](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/identity-proxy.md) |
-| Logs, spans, persistence, and LLM calls | [Logs, telemetry, and LLM](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/logs-telemetry.md) |
-| npm wrapper and executable distribution | [Packaging](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/packaging.md) |
+| Entrypoint, client, and daemon composition | [Bootstrap](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/bootstrap.md) and [Process model](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/process-model.md) |
+| CLI/TUI transport and daemon HTTP listeners | [RPC](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/rpc.md) and [Presentation](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/presentation.md) |
+| Commands, domain policies, and runtime contracts | [Application](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/application.md), [Domain](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/domain.md), and [Ports](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/ports.md) |
+| Host processes and containers | [Runtime](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/runtime.md) |
+| Configuration loading and reload | [Config pipeline](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/config-pipeline.md) |
+| Credentials and proxy traffic | [Identity and proxy](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/identity-proxy.md) |
+| Logs, spans, persistence, and LLM calls | [Logs, telemetry, and LLM](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/logs-telemetry.md) |
+| npm wrapper and executable distribution | [Packaging](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/packaging.md) |
 
 Packaging happens before execution, so it is documented separately from the running session. Both diagrams use the site's light/dark theme instead of fixed node colors.
 
@@ -183,7 +183,7 @@ as dependencies.
 
 ## Related
 
-- [Internals (contributor guide)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/index.md) — file-by-file map of the running code
+- [Internals (contributor guide)](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/index.md) — file-by-file map of the running code
 - [How it fits together](overview) — operator view of supervisor vs TUI vs CLI vs MCP
 - [Building from source](typescript)
 - Agent rules: `.cursor/rules/architecture.mdc`

@@ -16,7 +16,7 @@ bun run ../../app/src/bin.ts
 
 If a supervisor session already exists, the TUI attaches to it. Preferences: `tui.json` / `DEVCTL_TUI_CONFIG` — see [Building from source](typescript).
 
-![devctl TUI dashboard — service health on the left, a live structured log stream on the right, and running/proxy/MCP/ADC chips in the header](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-dashboard.png)
+![devctl TUI dashboard — service health on the left, a live structured log stream on the right, and running/proxy/MCP/ADC chips in the header](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-dashboard.png)
 
 ## First run
 
@@ -75,7 +75,7 @@ Keyboard-first. Chords use **command** on macOS and **ctrl** on Linux and Window
 
 The status bar only lists keys that work **on the current screen**. There is no idle command row — `/` and the OS palette chord open the command overlay.
 
-![The command overlay ranks matching slash commands as you type — here filtered to commands starting with “re”](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-command.png)
+![The command overlay ranks matching slash commands as you type — here filtered to commands starting with “re”](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-command.png)
 
 ## Nav tabs (5)
 
@@ -85,7 +85,7 @@ Everything else is a slash command (or a letter jump): `/auth`, `/credentials`, 
 
 ## Screens
 
-![The services screen — the list on the left, a live inspector on the right with status chips, two-column facts, and a scrollable resolved-env pane (secrets redacted)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-services.png)
+![The services screen — the list on the left, a live inspector on the right with status chips, two-column facts, and a scrollable resolved-env pane (secrets redacted)](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-services.png)
 
 - **Dashboard** — services, proxy, live log tail. `t` and `m` hide the timestamp and metadata columns on that tail, the same keys and the same saved `tui.json` values as Logs. Identity lives on `/auth`; ADC status is in the header. When nothing is running, a **last session** panel shows leftover PIDs from the previous supervisor (same data `devctl status` prints when the socket is down)
 - **Services** — list plus a live inspector: status chips, two-column facts, then a scrollable **resolved** env table (key column + clipped value; dotenv, profile, secrets, plugins, runtime ports). Click a row for the full value. Narrow terminals stack the panes. `enter` opens the full detail screen
@@ -102,7 +102,7 @@ Everything else is a slash command (or a letter jump): `/auth`, `/credentials`, 
 - **Settings** — grouped prefs: **save scope** (this repository overlay vs all checkouts), theme, display size, web console appearance, mouse, leader, scroll speed, log timestamps/metadata, **MCP** page, **Regenerate tokens** (`regenerate_session_tokens`, off by default; on remints saved MCP and web bearers after 7 days), web console on/off and port, inspect body cap (writes `.devctl/config.local.yaml`), about, scoped reset. `←`/`→` writes the highlighted cycle or toggles, except **web port** which previews until Enter. Reset asks first and leaves MCP listen and token regeneration as they are. Default writes `~/.devctl/state/<repoID>/tui.json`; switch Save to for `~/.devctl/tui.json`. MCP listen always stays per checkout. `DEVCTL_TUI_CONFIG` keeps changes session-only; layer badges then show `override` or `default`, not an ignored overlay.
 - **MCP** — Listen `[ ON ]` / `[ OFF ]`, port stepper `‹ N ›`, per-agent **Copy JSON** / **Copy TOML**, and a **Tools** list grouped by purpose (inspect, logs, diagnostics, control, setup) with each tool marked `read` or `write`; `space` enables or disables the highlighted one, all on by default. Off by default. See [MCP](mcp)
 
-![The LLM screen — recent calls with caller, model, and latency, and the selected conversation beside them](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-llm.png)
+![The LLM screen — recent calls with caller, model, and latency, and the selected conversation beside them](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-llm.png)
 
 `/reveal` toggles secret env values for this session only. The header shows `secrets shown`. It does not restore log lines, LLM request/response bodies, or traffic inspector payloads; those are redacted when stored.
 
@@ -238,7 +238,7 @@ Status is never color-only: `✓` healthy, `●` running, `!` warning, `✗` fai
 
 `/themes` opens a picker with live preview. Built-ins:
 
-![The theme picker with live preview — devctl (active), ember, tokyonight, catppuccin, nord, gruvbox, kanagawa, dracula and more](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-themes.png)
+![The theme picker with live preview — devctl (active), ember, tokyonight, catppuccin, nord, gruvbox, kanagawa, dracula and more](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-themes.png)
 
 - Product: `devctl` (default), `ember`
 - Claude Code: `claude-code` (terracotta + warm charcoal), `claude-code-light` (warm parchment); available in both TUI and web theme pickers

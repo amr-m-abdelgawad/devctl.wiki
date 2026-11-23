@@ -14,8 +14,8 @@ The running product is TypeScript on [Bun](https://bun.sh) with an [OpenTUI](htt
 | [Onboard your repository](onboarding) | Inventory, configure, validate, and verify your own stack |
 | [Examples & recipes](examples) | Frontend, workers, containers, proxy, and tracing workflows |
 | [Developer setup](developer-setup) | Day-to-day loop without admin privileges |
-| [Demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md) | Local invoicing example (no Google Cloud; opt-in Docker `data` profile) |
-| [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md) | Onboard a repo, or debug a service devctl is already running |
+| [Demo platform](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md) | Local invoicing example (no Google Cloud; opt-in Docker `data` profile) |
+| [Agent skills](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/README.md) | Onboard a repo, or debug a service devctl is already running |
 
 ## Using it
 
@@ -62,8 +62,8 @@ These pages are **not** the operator manual. They map the TypeScript tree for pe
 
 | Page | Side |
 |------|------|
-| [Internals (contributor guide)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/index.md) | How to read the repo, every layer, RPC, adding features |
-| [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md) | Source loop, tests, and where to edit docs |
+| [Internals (contributor guide)](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/index.md) | How to read the repo, every layer, RPC, adding features |
+| [Contributing](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CONTRIBUTING.md) | Source loop, tests, and where to edit docs |
 
 ## Reference
 
@@ -74,8 +74,8 @@ These pages are **not** the operator manual. They map the TypeScript tree for pe
 | [Roadmap](roadmap) | Phases before v1.0, experimental features, feedback from other stacks |
 | [Platform bets](platform-bets) | Remote/multi-repo/k8s/OIDC/signing — design separately |
 | [npm publishing](npm-publishing) | Maintainer bootstrap, trusted publishing, and release trust |
-| [Changelog](https://github.com/amr-m-abdelgawad/devctl/blob/main/CHANGELOG.md) | Notable changes, newest first |
-| [License](https://github.com/amr-m-abdelgawad/devctl/blob/main/LICENSE) | MIT |
-| [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md) | How to report a vulnerability |
+| [Changelog](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CHANGELOG.md) | Notable changes, newest first |
+| [License](https://github.com/amr-m-abdelgawad/Devctl/blob/main/LICENSE) | MIT |
+| [Security policy](https://github.com/amr-m-abdelgawad/Devctl/blob/main/SECURITY.md) | How to report a vulnerability |
 
 Configuration never hard-codes service names, ports, or service accounts. Those belong in `.devctl/`.

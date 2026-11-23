@@ -94,8 +94,8 @@ Integration tests that need Google stay skipped unless credentials are present.
 
 ## Related
 
-- [Internals](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/index.md) — how to read the source, not only the folder names
+- [Internals](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/index.md) — how to read the source, not only the folder names
 - [Installation](installation)
 - [TUI](tui)
 - [How it fits together](overview)
-- [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md)
+- [Contributing](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CONTRIBUTING.md)

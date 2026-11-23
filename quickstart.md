@@ -18,7 +18,7 @@ For a guided path from existing startup commands to a validated configuration, f
 
 ## In the TUI
 
-![The devctl dashboard after `enter` starts a profile — services healthy on the left, a live log stream on the right](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-dashboard.png)
+![The devctl dashboard after `enter` starts a profile — services healthy on the left, a live log stream on the right](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-dashboard.png)
 
 1. Press `o` to pick a profile (if you defined any).
 2. On an empty dashboard, `enter` starts the default profile (first profile name alphabetically) after a plan overlay.
@@ -57,12 +57,12 @@ cd examples/demo-platform
 bun run ../../app/src/bin.ts
 ```
 
-No Google Cloud for the host services. Profiles: `minimal`, `backend`, `full`, and opt-in `data` (Docker/PostgreSQL). Empty start is `backend` (first name alphabetically). Details: [demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md).
+No Google Cloud for the host services. Profiles: `minimal`, `backend`, `full`, and opt-in `data` (Docker/PostgreSQL). Empty start is `backend` (first name alphabetically). Details: [demo platform](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md).
 
 ## Related
 
 - [Installation](installation)
 - [Configuration](configuration)
 - [Developer setup](developer-setup)
-- [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md)
+- [Agent skills](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/README.md)
 - [Doctor](doctor)

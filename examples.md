@@ -37,7 +37,7 @@ devctl start --profile full
 
 Open the billing app at [localhost:18003](http://127.0.0.1:18003). Its first start installs frontend dependencies if they are missing. This is the demo application's UI; the devctl management console runs separately on port 18900.
 
-The [billing-console service](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/.devctl/services/billing-console.yaml) declares its startup command and working directory, depends on `invoices-api`, and wires `AUTH_URL` and `API_URL` to `${services.<name>.url}` so local overlays go through the proxy hub (`identity.local` / `invoices-api.local`). Vite rewrites those to `DEVCTL_PROXY_URL` plus a `Host` header so you do not need `/etc/hosts`.
+The [billing-console service](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/.devctl/services/billing-console.yaml) declares its startup command and working directory, depends on `invoices-api`, and wires `AUTH_URL` and `API_URL` to `${services.<name>.url}` so local overlays go through the proxy hub (`identity.local` / `invoices-api.local`). Vite rewrites those to `DEVCTL_PROXY_URL` plus a `Host` header so you do not need `/etc/hosts`.
 
 For your repository, use its existing frontend command and actual environment variable names. Group the frontend and backend under a full profile while keeping a smaller backend profile for API-only work. See [Onboarding](onboarding).
 
@@ -49,7 +49,7 @@ devctl logs invoices-worker
 devctl restart invoices-worker
 ```
 
-The demo worker polls the invoices API and finalizes queued jobs. Its configuration shows how to order startup and supply upstream URLs. The optional token-watch loop also demonstrates token refresh; credential errors from that loop require the Google setup described in the [demo README](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md).
+The demo worker polls the invoices API and finalizes queued jobs. Its configuration shows how to order startup and supply upstream URLs. The optional token-watch loop also demonstrates token refresh; credential errors from that loop require the Google setup described in the [demo README](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md).
 
 Starting a named service expands its dependencies automatically. Restarting the worker restarts only that service. Stopping a shared dependency also stops its dependents, so use the narrowest service command that fits your task. See [Services](services#start-stop-restart).
 
@@ -63,7 +63,7 @@ devctl status
 devctl run migrate
 ```
 
-The [PostgreSQL definition](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/.devctl/services/postgres.yaml) uses `container.image`, named host/container ports, and a health check. It maps host port **18004** to PostgreSQL's container port **5432**. It lives in the separate `data` profile so the normal host-service profiles do not require Docker.
+The [PostgreSQL definition](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/.devctl/services/postgres.yaml) uses `container.image`, named host/container ports, and a health check. It maps host port **18004** to PostgreSQL's container port **5432**. It lives in the separate `data` profile so the normal host-service profiles do not require Docker.
 
 The demo `migrate` task starts PostgreSQL as a dependency and prints a confirmation message; it does not apply a real database schema. Replace that task command with your repository's migration tool. Tasks run to completion and do not become continuously running services. See [hooks and tasks](services#hooks-and-one-off-tasks).
 
@@ -76,7 +76,7 @@ devctl web start --print-url
 
 Open the printed console link and go to Traces. The telemetry generator periodically runs an `invoice.fulfill` workflow through the proxy, invoices API, and identity service. Select a trace to inspect overlapping spans and correlated logs. Some generated traces intentionally include a failed `stripe.charge` span to demonstrate error investigation.
 
-![Demo request waterfall spanning telemetry, proxy, invoices API, and identity](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-trace-waterfall.png)
+![Demo request waterfall spanning telemetry, proxy, invoices API, and identity](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-trace-waterfall.png)
 
 To inspect the same evidence from the terminal:
 
@@ -102,7 +102,7 @@ See [Proxy inspect](proxy#inspect-bodies) and [LLM inspector](llm#proxy-capture-
 
 The demo includes three routes to the same worker upstream: service-account impersonation, user IAP, and IAP with impersonation. They are useful configuration references, but they require your actual Google project, account, permissions, and audience before you can exercise the intended credentials.
 
-Start with the [demo's credential walkthrough](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md#credential-iap-and-identity-patterns). Use [Authentication](authentication), [Impersonation](impersonation), and [IAP](iap) to choose the matching identity setup. Keep account identifiers consistent across routes and the worker's token-watch environment. Use [Doctor](doctor) to check the prerequisites before testing requests.
+Start with the [demo's credential walkthrough](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md#credential-iap-and-identity-patterns). Use [Authentication](authentication), [Impersonation](impersonation), and [IAP](iap) to choose the matching identity setup. Keep account identifiers consistent across routes and the worker's token-watch environment. Use [Doctor](doctor) to check the prerequisites before testing requests.
 
 For a local proxy request that needs no Google authentication, use the demo's API route while `minimal` is running:
 

@@ -20,7 +20,7 @@ flowchart TB
 
 Organization policies that disable service-account impersonation or constrain ADC will make Doctor report UNAVAILABLE even when IAM bindings look correct. Confirm those policies before changing developer machines.
 
-See [examples/admin-iam.yaml](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/admin-iam.yaml) for a permission-distribution sketch (documentation only; not loaded at runtime).
+See [examples/admin-iam.yaml](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/admin-iam.yaml) for a permission-distribution sketch (documentation only; not loaded at runtime).
 
 ## Related
 

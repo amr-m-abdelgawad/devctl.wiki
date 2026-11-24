@@ -101,7 +101,7 @@ The npm package supports macOS arm64/x64, Linux arm64/x64 (glibc or musl), and W
 
 - [Quick start](quickstart)
 - [Building from source](typescript)
-- [Contributing](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CONTRIBUTING.md)
+- [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md)
 - [npm publishing (maintainers)](npm-publishing)
 - [How it fits together](overview)
-- [Changelog](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CHANGELOG.md)
+- [Changelog](https://github.com/amr-m-abdelgawad/devctl/blob/main/CHANGELOG.md)

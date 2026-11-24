@@ -2,7 +2,7 @@
 
 Operate your local stack and investigate requests in a browser. The web console shares the supervisor with the TUI, CLI, and MCP, so a service started in one appears in the others.
 
-![Web console overview with service health, lifecycle controls, profiles, proxy requests, and recent errors](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-overview.png)
+![Web console overview with service health, lifecycle controls, profiles, proxy requests, and recent errors](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-overview.png)
 
 ## Open your session
 
@@ -37,7 +37,7 @@ web:
 
 Run `devctl config validate` after a hand edit, then `devctl reload` if the supervisor is already running. A settings save already reloads. The port must differ from the proxy, token endpoint, OTLP receiver, and gRPC route ports. The listener accepts loopback addresses only. See [Security](security) for the access model.
 
-![Settings — save scope, appearance, the loopback web listener, and the inspect body cap](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-settings.png)
+![Settings — save scope, appearance, the loopback web listener, and the inspect body cap](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-settings.png)
 
 ## Choose a color theme
 
@@ -114,7 +114,7 @@ Open **Configuration → Edit config** to edit the active YAML file. The editor 
 
 ## Explore the dependency graph
 
-![Dependency graph with service topology, request and log rate charts, latency, and host resource charts](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-graph.png)
+![Dependency graph with service topology, request and log rate charts, latency, and host resource charts](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-graph.png)
 
 Open Topology & metrics to see dependencies alongside current service state and runtime signals. Search for a service to center its node, change the zoom, and scroll within the graph. Use it to understand which services sit upstream of a failure before deciding what to restart.
 
@@ -124,7 +124,7 @@ Graph charts use that same 10-second window: requests against failed requests fr
 
 ## Follow a request into its trace
 
-![Trace waterfall with spans across services and correlated logs](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-trace-waterfall.png)
+![Trace waterfall with spans across services and correlated logs](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-trace-waterfall.png)
 
 1. Find a request in the overview's recent proxy traffic, or open Traces.
 2. Open its trace to inspect the span waterfall and identify an error or slow operation.
@@ -135,25 +135,25 @@ The proxy emits request spans. Deeper application spans require your services to
 
 ## Read logs, LLM calls, and traffic
 
-![Structured logs with service and severity filters and trace identifiers](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-logs.png)
+![Structured logs with service and severity filters and trace identifiers](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-logs.png)
 
 Open Logs to follow the supervisor ring. The page keeps up to `logs.max_memory_events` events (default 50,000), virtualizes the viewport, and polls only new lines with `next_cursor` while the tab is visible and live. Scroll up to backfill older pages (`prev_cursor`, `direction=backward`). Pause freezes follow; **Clear** hides earlier lines in this tab without touching the daemon. Filter chips use `/api/logs/stats` counts, not whatever is on screen.
 
 Search is substring or regex (`f` focuses the box). A searchable service picker replaces an unbounded strip of service chips. The **Exclude** menu next to it hides one or more services from the list, the counts, and the export; excluding the service a pane is filtered to returns that pane to all services. **Filters & view options** opens a dropdown for noise filters and display controls, with submenus for wrapping and session history. **All filters & session history** opens time bounds, source, request/trace IDs, and attribute filters in a dialog. These controls float over the page, leaving the taller log list available behind them. Date/time inputs use the browser's local timezone. **ERROR+** (`e`), the Levels menu (choose multiple severities), **hide health**, the system-source toggle (`auth` / `mcp` / `devctl` / `proxy`), and **hide grpc** (`b`) match the TUI. Hide health drops supervisor probes and request logs for HTTP health/ready/live endpoints and gRPC `grpc.health.v1.Health`, from the service and from the proxy. Hide grpc drops gRPC proxy logs from the page, the facet counts, and export; HTTP proxy logs stay. Advanced filters select source, request ID, trace ID, or an exact attribute key/value; **Deduplicate requests** groups repeated request IDs. These filters and the system-source toggle apply on the supervisor, so paging, counts, and exports use the same filter. **Full screen** (`z`, Escape to leave) hides surrounding chrome. Wrap cycles clip → wrap selected → wrap all (`w`). Split (`\`) opens a second pane on the same buffer with its own service filter and follow/pin. History loads a persisted session; **Export** downloads NDJSON using the selected session and query filters. Keys on Logs: `j`/`k` move, `f` search, `p` pause, `g` latest (`pinned · +N new` when you leave the tail), `e` ERROR+, `b` gRPC logs, `\` split, `w` wrap. Select a row to pin the view and expand its message; the selected row has a clear highlight. Arrow keys or j/k move through records, and Enter or the row’s inspect arrow opens details. Wide screens show a closable side panel; smaller screens open details separately, preserving the log list’s height and scroll position. Details start with the readable message and metadata, with JSON available in a separate tab. In the JSON tree, click a long field or **Show more** to read its full value with line breaks and wrapping; **Show less** folds it back. Enter expands or folds the selected value, and the Value button copies the full text. Use the selection bar to move, copy the message, inspect, or clear selection. Latest returns to live follow and clears selection. Narrow log rows stack metadata above the message so service names never crowd it out. Service stdout and stderr work without enabling OTLP. See [Logs](logs) for retention and export.
 
-![LLM calls — filter by caller, status, and model, and read the selected conversation or its JSON](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-llm.png)
+![LLM calls — filter by caller, status, and model, and read the selected conversation or its JSON](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-llm.png)
 
 The LLM view is a list plus live inspector. Caller, status, and model filters query the supervisor, with a searchable caller picker. Pause holds the list; **Load older calls** pauses live refresh while browsing history, and **Back to live** returns to the newest page. A pinned call stays open across filter changes, with a notice when it is outside the current results. Select a call to read the conversation, or switch to JSON for a collapsible tree (path breadcrumb, expand/collapse, copy path or value) and a syntax-colored pretty view. Find highlights matching keys and values. The selected call stays open when newer calls arrive. Search matches prompts and metadata stored on the supervisor. Enable and configure [LLM inspector](llm) separately: either pull LiteLLM spend logs or capture traffic on a devctl proxy route. An empty LLM view does not mean the web console is broken; it needs a configured source receiving traffic.
 
 ## Inspect proxied HTTP and gRPC bodies
 
-![Traffic — captured proxy hops, with the selected request and response body](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-traffic.png)
+![Traffic — captured proxy hops, with the selected request and response body](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-traffic.png)
 
 The Traffic view (`#/traffic` and `#/traffic/:id`) is a list plus live inspector for hops captured on `inspect.enabled` proxy routes. The searchable caller picker keeps one originating service (or hops with no caller) so a noisy neighbor does not bury the service you are debugging. Route, method, protocol, and status filters query the supervisor. Pause and **Load older requests** let you browse history; **Back to live** returns to the newest page. Click a row to inspect JSON as a navigable tree or syntax-colored pretty text (copy path/value, find, wrap), or switch to raw. Logs and span attributes use the same viewer. The selected hop stays open when newer hops arrive. `j`/`k` moves the list. Overview request paths link here when a captured body exists. Direct sockets that never hit the proxy are not shown. See [Proxy inspect](proxy#inspect-bodies).
 
 ## Doctor and identity
 
-![Doctor in the web console — the same checks as the CLI, with a reviewed action to free a port](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-doctor.png)
+![Doctor in the web console — the same checks as the CLI, with a reviewed action to free a port](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-doctor.png)
 
 **Doctor** (`#/doctor`) is in the management navigation. Search checks or choose Issues only to focus on failures and warnings. It runs the same checks as `devctl doctor` on visit and on Refresh, with severity, message, and hint. Each error port that names a holder offers **Free port** after you review the process ID, command, and port. When two or more of those ports are listed, **Free all N ports** stops each one after a single confirmation. One failure does not skip the rest. The supervisor rechecks the holder before every signal, then refreshes the report. See [Doctor](doctor).
 

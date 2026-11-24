@@ -9,7 +9,7 @@ Editors and agents: point at the JSON Schema so field names complete.
 version: 1
 ```
 
-The schema file lives at [`schema/devctl.config.schema.json`](https://github.com/amr-m-abdelgawad/Devctl/blob/main/schema/devctl.config.schema.json). The demo config uses a relative path so it works offline.
+The schema file lives at [`schema/devctl.config.schema.json`](https://github.com/amr-m-abdelgawad/devctl/blob/main/schema/devctl.config.schema.json). The demo config uses a relative path so it works offline.
 
 ## Discovery
 
@@ -138,13 +138,13 @@ entry includes the winning source file and layer (`main`, `modular_service`,
 `--json` for structured output. `config validate|show|diff` apply the sticky
 session overlay (or `--overlay <name>`).
 
-![devctl config diff — each effective value with the file and layer that won](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/cli-config-diff.png)
+![devctl config diff — each effective value with the file and layer that won](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/cli-config-diff.png)
 
 Checks: YAML syntax, required fields, unknown fields, service references, dependency conditions and cycles, HTTP recipes (url, body vs form, reserved outputs, expose requires proxy, recipe cycles, `${http.*}` / `${token}` refs), health thresholds, duplicate ports, identities, proxy routes (including per-service `proxy` fragments and synthesized `expose` / `http.*.expose` routes merged at load), `proxy.listen.port` when `proxy.enabled` is true, environment references, profile references, optional `plugins[].path`, `telemetry.otlp.listen` (loopback host, valid port, no collision with the proxy/token-endpoint/gRPC-route ports), `web.listen` (loopback host, valid port, no collision with the proxy/token-endpoint/OTLP/gRPC-route ports), and `web.dock` (at most eight iframe or text cards, each a loopback URL or a configured service port, never the web console's own port; a text card may name up to six JSON `metrics` keys).
 
 The TUI Config screen `v` / `/buffer` overlay validates this text before writing. Invalid YAML is not saved. `e` still opens `$EDITOR`.
 
-![The TUI Config screen — merged project, google, runtime, logs, proxy routes, services, and tasks in one view](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-config.png)
+![The TUI Config screen — merged project, google, runtime, logs, proxy routes, services, and tasks in one view](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-config.png)
 
 The supervisor watches `.devctl/` (`fs.watch`, ~200ms debounce) and runs the same path as `/reload`. `devctl reload` and TUI `/reload` re-read configuration, publish `ConfigurationChanged`, and list services that must restart because command, environment, ports, identity, or `watch` changed. A running proxy hot-swaps routes when listen addresses are unchanged — see [Proxy](proxy).
 

@@ -80,7 +80,7 @@ flowchart LR
 
 Redaction is the default everywhere a value is shown. For example, `devctl exec <service> --print-env` masks secret-like names before printing:
 
-![devctl exec --print-env with `DEVCTL_INTERNAL_TOKEN` and `DEVCTL_TOKEN_URL` masked as `********`](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/cli-print-env.png)
+![devctl exec --print-env with `DEVCTL_INTERNAL_TOKEN` and `DEVCTL_TOKEN_URL` masked as `********`](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/cli-print-env.png)
 
 Proxy log lines include method, path, route, identity, status, duration — never the bearer header.
 
@@ -148,7 +148,7 @@ Override the home directory with `DEVCTL_HOME`.
 
 ## Disclaimer
 
-devctl is provided as-is. You use it at your own risk. It starts the processes in your configuration, reads the environment and secrets you point it at, and can mint cloud tokens or decrypt a SOPS file on your machine. You are responsible for that configuration, those credentials, and the commands it runs. The authors and contributors accept no liability for loss, damage, or unauthorized access that results from using it. See the [MIT license](https://github.com/amr-m-abdelgawad/Devctl/blob/main/LICENSE).
+devctl is provided as-is. You use it at your own risk. It starts the processes in your configuration, reads the environment and secrets you point it at, and can mint cloud tokens or decrypt a SOPS file on your machine. You are responsible for that configuration, those credentials, and the commands it runs. The authors and contributors accept no liability for loss, damage, or unauthorized access that results from using it. See the [MIT license](https://github.com/amr-m-abdelgawad/devctl/blob/main/LICENSE).
 
 ## Related
 
@@ -160,4 +160,4 @@ devctl is provided as-is. You use it at your own risk. It starts the processes i
 | [Proxy](proxy) | Request flow and token endpoint |
 | [MCP](mcp) | Loopback Streamable HTTP |
 | [Environment](environment) | Source order, keychain, Secret Manager |
-| [Security policy](https://github.com/amr-m-abdelgawad/Devctl/blob/main/SECURITY.md) | How to report a vulnerability |
+| [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md) | How to report a vulnerability |

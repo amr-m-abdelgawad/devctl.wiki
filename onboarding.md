@@ -21,7 +21,7 @@ Keep a remote API as an upstream URL unless this repository also contains its ru
 
 `devctl setup` can write a starter configuration. Review it against your inventory. Alternatively, create `.devctl/config.yaml` yourself.
 
-This complete example describes the existing identity service in the [demo platform](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md). It assumes the repository root contains `identity/main.py`, which serves `/health` on port 18001. For your own application, replace the command, directory, port, and health URL with the values you verified in step 1.
+This complete example describes the existing identity service in the [demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md). It assumes the repository root contains `identity/main.py`, which serves `/health` on port 18001. For your own application, replace the command, directory, port, and health URL with the values you verified in step 1.
 
 ```yaml
 # yaml-language-server: $schema=https://raw.githubusercontent.com/amr-m-abdelgawad/devctl/main/schema/devctl.config.schema.json
@@ -99,7 +99,7 @@ Once the service is healthy, use `devctl attach` for the TUI or `devctl web star
 
 ## Let an agent help
 
-The [devctl-onboard skill](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/devctl-onboard/SKILL.md) follows the same inventory, draft, validate, and runtime verification sequence. Follow [Agent skills](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/README.md) to install or reference it in your coding agent, then ask:
+The [devctl-onboard skill](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/devctl-onboard/SKILL.md) follows the same inventory, draft, validate, and runtime verification sequence. Follow [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md) to install or reference it in your coding agent, then ask:
 
 > Onboard this repository to devctl. Inventory the real startup commands, ports, dependencies, and environment variable names. Follow devctl-onboard, keep secrets out of YAML, validate the configuration, and verify the smallest local profile. Report any missing prerequisites.
 

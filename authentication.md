@@ -36,7 +36,7 @@ User identity and service identity are separate. A service or proxy route must d
 
 The TUI **identity** tab (`a`) and the [web console](web) Identity page (`#/identity`, header ADC chip) show user, project, source, ADC, gcloud (TUI), configured SAs, impersonation availability, and whether IAP routes exist. Login stays `devctl auth login` / TUI `/auth login`. The **credentials** tab lists store backend and entry names only.
 
-![The TUI identity tab — Google identity (user, project, source, ADC, gcloud), configured service accounts with impersonation state, and whether IAP routes are present](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-identity.png)
+![The TUI identity tab — Google identity (user, project, source, ADC, gcloud), configured service accounts with impersonation state, and whether IAP routes are present](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-identity.png)
 
 IAP routes with a service-account identity impersonate that account and then mint an IAP ID token. See [Impersonation](impersonation) and [IAP](iap).
 

@@ -40,7 +40,7 @@ flowchart LR
 
 MCP is **not** a nav tab. Flip **Listen** (`space` / `enter`). The header shows an **MCP** chip when it is running.
 
-![The TUI MCP settings page — Listen toggle and port stepper, then tools grouped by purpose (inspect, logs, diagnostics, control) each marked read or write](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-mcp.png)
+![The TUI MCP settings page — Listen toggle and port stepper, then tools grouped by purpose (inspect, logs, diagnostics, control) each marked read or write](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-mcp.png)
 
 The default port is derived from the repo so checkouts do not collide:
 
@@ -85,7 +85,7 @@ The file holds the bearer token: keep it out of git, and write it again after
 `devctl mcp --rotate` (or after a remint when `regenerate_session_tokens` is
 on). It needs a running listener (`devctl mcp --on --write …`).
 
-![devctl mcp — the loopback URL and ready-to-paste config snippets for Claude, Cursor, Kilo Code, and Codex, each with the bearer header (token redacted here)](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/cli-mcp.png)
+![devctl mcp — the loopback URL and ready-to-paste config snippets for Claude, Cursor, Kilo Code, and Codex, each with the bearer header (token redacted here)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/cli-mcp.png)
 
 ## Tools and resources
 
@@ -118,7 +118,7 @@ on). It needs a running listener (`devctl mcp --on --write …`).
 | `run_task` | control | Run a named task from configuration; output is also in the log ring as `task:<name>` |
 | `start_proxy` / `stop_proxy` | control | Start or stop the local reverse proxy |
 | `exec_service` | control | Run an arbitrary command in a service's resolved environment/cwd, or inspect its redacted environment with `print_env`. **Off by default.** Enable it on the TUI MCP page. Running a command requires `confirm: true` |
-| `get_setup_guide` | setup | The onboarding guide for authoring a `.devctl`, and the procedure for debugging a service that is already running. `section`: `procedure` (default), `authoring`, `discovery`, `debug`. `debug` is [`skills/devctl-debug`](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/devctl-debug/SKILL.md). The other sections are [`skills/devctl-onboard`](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/devctl-onboard/SKILL.md). Compiled into the binary so no skill install is needed |
+| `get_setup_guide` | setup | The onboarding guide for authoring a `.devctl`, and the procedure for debugging a service that is already running. `section`: `procedure` (default), `authoring`, `discovery`, `debug`. `debug` is [`skills/devctl-debug`](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/devctl-debug/SKILL.md). The other sections are [`skills/devctl-onboard`](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/devctl-onboard/SKILL.md). Compiled into the binary so no skill install is needed |
 | `search_docs` | setup | Keyword search over the compiled-in product docs (`docs/*.md`) and the onboarding and service-debug skills. Pass `query`; optional `limit` (default 5, max 10). Returns ranked pages with short snippets — pass a hit's `path` to `get_doc` to read the whole page |
 | `get_doc` | setup | Return the full text of one embedded doc page. Pass `path` from a `search_docs` hit (e.g. `docs/proxy.md`); an unambiguous basename like `proxy.md` also resolves |
 | `validate_config` | setup | Validate configuration and return the loader's exact issues. No arguments validates what is on disk; `text` validates a candidate `config.yaml` through the real load pipeline before it is written |
@@ -169,5 +169,5 @@ Doctor may report ports “in use” while your own services hold them — that 
 - [LLM inspector](llm)
 - [Proxy](proxy)
 - [How it fits together](overview)
-- [Agent skills](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/README.md)
+- [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md)
 - [Security](security)

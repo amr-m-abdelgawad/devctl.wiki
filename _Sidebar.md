@@ -7,7 +7,7 @@
 * [Onboard your repository](onboarding)
 * [Examples & recipes](examples)
 * [Developer setup](developer-setup)
-* [Agent skills](https://github.com/amr-m-abdelgawad/Devctl/blob/main/skills/README.md)
+* [Agent skills](https://github.com/amr-m-abdelgawad/devctl/blob/main/skills/README.md)
 
 **Use**
 * [Web console](web)
@@ -37,9 +37,9 @@
 * [Security](security)
 
 **Reference**
-* [Changelog](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CHANGELOG.md)
+* [Changelog](https://github.com/amr-m-abdelgawad/devctl/blob/main/CHANGELOG.md)
 * [Building from source](typescript)
 * [npm publishing](npm-publishing)
-* [Contributing](https://github.com/amr-m-abdelgawad/Devctl/blob/main/CONTRIBUTING.md)
-* [Internals (source map)](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/internals/README.md)
-* [Security policy](https://github.com/amr-m-abdelgawad/Devctl/blob/main/SECURITY.md)
+* [Contributing](https://github.com/amr-m-abdelgawad/devctl/blob/main/CONTRIBUTING.md)
+* [Internals (source map)](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/internals/README.md)
+* [Security policy](https://github.com/amr-m-abdelgawad/devctl/blob/main/SECURITY.md)

@@ -55,9 +55,9 @@ telling you to add X, bind an overlay without those refs, or set
 
 See [Environment](environment#per-service-named-overlays).
 
-![The TUI profiles screen — the current profile highlighted, each profile showing its member services and count](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-profiles.png)
+![The TUI profiles screen — the current profile highlighted, each profile showing its member services and count](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-profiles.png)
 
-Empty-dashboard `enter` uses the first profile name **alphabetically** when no session profile is set — YAML key order does not matter. In the [demo platform](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md) that is `backend`, not `console` or `data`.
+Empty-dashboard `enter` uses the first profile name **alphabetically** when no session profile is set — YAML key order does not matter. In the [demo platform](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md) that is `backend`, not `console` or `data`.
 
 `devctl start` / MCP `start_services` with **no** profile and **no** names starts the active session profile, or the first configured profile (alphabetically). With no profiles it fails closed. Pass `--profile` or explicit names to stay on a subset. It never expands to every service just because the list was empty.
 

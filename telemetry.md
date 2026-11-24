@@ -122,11 +122,11 @@ View a trace three ways:
 - **Web UI** — an opt-in loopback explorer (below) with a waterfall, correlated
   logs, dependency graph, and rate/latency charts.
 
-![A distributed trace in the web explorer — 15 spans across 4 services (telemetry, proxy, invoices-api, identity) with correlated logs below](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-trace-waterfall.png)
+![A distributed trace in the web explorer — 15 spans across 4 services (telemetry, proxy, invoices-api, identity) with correlated logs below](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-trace-waterfall.png)
 
 The same trace in the TUI: a ◎ marker on a log row opens a full-width waterfall; `j`/`k` selects a span and `enter` opens that span's logs.
 
-![The trace waterfall in the TUI — span kinds legend, per-span durations, and the timeline for one request across services](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-trace.png)
+![The trace waterfall in the TUI — span kinds legend, per-span durations, and the timeline for one request across services](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-trace.png)
 
 ## Web UI
 

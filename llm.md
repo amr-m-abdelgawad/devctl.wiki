@@ -25,7 +25,7 @@ flowchart LR
   Store --> CLI
 ```
 
-The demo's `minimal` profile (`examples/demo-platform`) includes a stdlib OpenAI-compatible **stub** (`services.llm`) captured with `type: proxy` — no LiteLLM and no cloud key. See the [demo README](https://github.com/amr-m-abdelgawad/Devctl/blob/main/examples/demo-platform/README.md#traffic-inspector-and-llm-stub).
+The demo's `minimal` profile (`examples/demo-platform`) includes a stdlib OpenAI-compatible **stub** (`services.llm`) captured with `type: proxy` — no LiteLLM and no cloud key. See the [demo README](https://github.com/amr-m-abdelgawad/devctl/blob/main/examples/demo-platform/README.md#traffic-inspector-and-llm-stub).
 
 ## Config
 
@@ -165,9 +165,9 @@ TUI list shows caller next to status; detail has `caller` then `via` (proxy) or 
 
 ## Surfaces
 
-![The web LLM inspector — list, conversation, and the attributes captured off the proxy](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/web-llm.png)
+![The web LLM inspector — list, conversation, and the attributes captured off the proxy](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/web-llm.png)
 
-![The TUI LLM screen — the same calls, with the conversation inspector open on the selected row](https://github.com/amr-m-abdelgawad/Devctl/blob/main/docs/assets/manual/tui-llm.png)
+![The TUI LLM screen — the same calls, with the conversation inspector open on the selected row](https://github.com/amr-m-abdelgawad/devctl/blob/main/docs/assets/manual/tui-llm.png)
 
 Query stays on the store (RPC `llm_calls_page` / `get_llm_call`). Secrets are redacted again on MCP/web output.
 
